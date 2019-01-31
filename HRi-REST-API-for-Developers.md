@@ -19,6 +19,8 @@
 
 HRI API Flow Diagram:
  
+![](HRi/source/images/HRi System get data process-Page-1 for App.jpg)
+
 # HRi APIs
  HRI APIs แบ่งเป็นออกเป็น 2 ส่วนตามลักษณะการทำงาน
 1. **HRi Titan API** ส่วนของการส่งข้อมูลเข้ามาใน HRi เพื่อปรับปรุงข้อมูล
