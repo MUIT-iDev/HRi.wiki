@@ -1,7 +1,7 @@
 # HRi REST API for Developers 
    การใช้งาน HRi API สำหรับนักพัฒนาระบบ
 ### การขอรับ System Key เพื่อใช้
-1. ส่งข้อมูล Application โดยระบุข้อมูล ได้แก่
+1. ส่งข้อมูลของ Application ได้แก่ 1.1) ชื่อระบบ 1.2) ชื่อผู้ดูแลระบบ 1.3) IP Application Server 
 2.     
 ### วิธีการเรียกใช้ HRi API 
 1.
