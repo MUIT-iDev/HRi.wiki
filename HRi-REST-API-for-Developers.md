@@ -1,15 +1,24 @@
 # HRi REST API for Developers 
    การใช้งาน HRi API สำหรับนักพัฒนาระบบ
-### การขอรับ System Key (เพื่อนำไปใช้รับ Access Token)
-1. Application ที่จะเรียกใช้ HRi API ส่งอีเมลขอรับ System Key มาที่ โดยระบุข้อมูลต่างๆ ดังนี้
-   1.1) ชื่อระบบ 
-   1.2) ชื่อผู้ดูแลระบบ 
-   1.3) IP Application Server 
-   
-### วิธีการเรียกใช้ HRi API 
-1.
-2.
+### การลงทะเบียนขอรับ API Key
+ 1. ระบบ ที่ต้องการขอใช้ HRi API ติดต่อขอลงทะเบียนเพื่อรับ API Key กับทีมผู้พัฒนาระบบ HRi โดยระบุข้อมูลต่างๆ สำหรับลงทะเบียน ดังนี้
+     * ชื่อระบบ 
+     * ชื่อผู้ดูแลระบบ 
+     * IP Address ของเครื่องขอใช้บริการ
 
+ 2. ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
+
+### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
+1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key`
+
+    ตัวอย่าง:
+ 
+   `https://jwt.mahidol.ac.th/v1/access/xxxxxxxxxx ` 
+
+2. ใช้ Access Token เพื่อเรียกใช้ HRi APIs ผ่าน โดยระบุไว้ในส่วน Header
+
+HRI API Flow Diagram:
+ 
 # HRi APIs
  HRI APIs แบ่งเป็นออกเป็น 2 ส่วนตามลักษณะการทำงาน
 1. **HRi Titan API** ส่วนของการส่งข้อมูลเข้ามาใน HRi เพื่อปรับปรุงข้อมูล
