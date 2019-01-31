@@ -9,7 +9,7 @@
  2. ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
-1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: https://jwt.mahidol.ac.th/v1/access/API_Key
+1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key`
 
     ตัวอย่าง:
  
