@@ -15,7 +15,7 @@
  
    `https://jwt.mahidol.ac.th/v1/access/xxxxxxxxxx ` 
 
-2. ใช้ Access Token เพื่อเรียกใช้ HRi APIs ผ่าน โดยระบุไว้ในส่วน Header
+2. ระบุ Access Token ไว้ในส่วน Header ของ URL: HRi APIs เพื่อ Verify การเรียกใช้ข้อมูลจากระบบ HRi
 
 HRI API Flow Diagram:
  
