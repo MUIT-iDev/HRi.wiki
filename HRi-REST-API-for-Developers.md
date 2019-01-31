@@ -17,9 +17,9 @@
 
 2. ระบุ Access Token ไว้ในส่วน Header ของ URL: HRi APIs เพื่อ Verify การเรียกใช้ข้อมูลจากระบบ HRi
 
-HRI API Flow Diagram:
- 
-![](HRi/source/images/HRi System get data process-Page-1 for App.jpg)
+**HRI API Flow Diagram:**
+
+ ![](https://raw.githubusercontent.com/MUIT-iDev/HRi/master/source/images/HRi%20System%20get%20data%20process-Page-1%20for%20App.jpg)
 
 # HRi APIs
  HRI APIs แบ่งเป็นออกเป็น 2 ส่วนตามลักษณะการทำงาน
