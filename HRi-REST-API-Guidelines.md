@@ -15,11 +15,11 @@
 
      https://hri-i.mahidol.ac.th/{odin/titan}/ 
 
-   ### Titan API Endpoints:
+   **Titan API Endpoints:**
 
      https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}  
 
-   ### Odin API Endpoints:<br/>
+   **Odin API Endpoints:**
       -
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
