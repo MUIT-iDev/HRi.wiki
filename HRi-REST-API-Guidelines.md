@@ -1,5 +1,5 @@
 ### HRi REST API Guidelines (การใช้งาน HRi API)
-# Getting Started
+# เริ่มต้นใช้งาน
 
 ### การลงทะเบียนขอรับ API Key
    ระบบที่ต้องการใช้ HRI API สามารถดำเนินขอรับ API Key การตามขั้นตอน ดังนี้
