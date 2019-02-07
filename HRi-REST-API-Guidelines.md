@@ -11,16 +11,13 @@
  2. ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
 
 ### API Endpoints
-   HRi API ต้อง Requestโดยใช้ URL ที่มีรูปแบบดังนี้:
-     
+   HRi API ต้อง Requestโดยใช้ URL ที่มีรูปแบบดังนี้:<br/>
       https://hri-i.mahidol.ac.th/{odin/titan}/[...]
 
-   Odin API Endpoints:
-
+   Odin API Endpoints:<br/>
       https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}
 
-   Odin API Endpoints:
-
+   Odin API Endpoints:<br/>
       -
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
