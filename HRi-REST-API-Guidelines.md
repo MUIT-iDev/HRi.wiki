@@ -1,5 +1,6 @@
-# HRi REST API Guidelines
-   การใช้งาน HRi API
+### HRi REST API Guidelines (การใช้งาน HRi API)
+# สิ่งที่ต้องทราบ
+
 ### การลงทะเบียนขอรับ API Key
    ระบบที่ต้องการใช้ HRI API สามารถดำเนินขอรับ API Key การตามขั้นตอน ดังนี้
  1. ติดต่อขอลงทะเบียนเพื่อรับ API Key กับทีมผู้พัฒนาระบบ HRi โดยระบุข้อมูลต่างๆ สำหรับลงทะเบียน ดังนี้
@@ -8,6 +9,19 @@
      * IP Address ของเครื่องขอใช้บริการ
 
  2. ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
+
+### API Endpoints:
+   HRi API ต้อง Requestโดยใช้ URL ที่มีรูปแบบดังนี้:
+   
+     `https://hri-i.mahidol.ac.th/{odin/titan}/[...]`
+
+   Odin API Endpoints:
+
+         `https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}
+
+   Odin API Endpoints:
+
+    -
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
 1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key`
@@ -28,7 +42,7 @@
 2. **HRi Titan API** ส่วนของการส่งผ่านข้อมูลต้นทางเข้ามาปรับปรุงในระบบ HRi
 
 
-### 1 HRi Odin API 
+## 1 HRi Odin API 
  ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Odin API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
       
       1.1 Information
@@ -37,7 +51,7 @@
 
       1.3 Tool
 
-### 2 HRi Titan API 
+## 2 HRi Titan API 
  ทำหน้าที่ให้บริการแก่ระบบข้อมูลต้นทางในการส่งผ่านข้อมูลที่มีการปรับปรุงเพิ่มเติมเข้ามาในระบบ HRi 
      
 
