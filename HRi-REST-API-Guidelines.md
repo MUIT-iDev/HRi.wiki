@@ -1,5 +1,5 @@
 # Table of contents
-
+[Getting Started](https://github.com/MUIT-iDev/HRi/wiki/Getting-Started)
 
 -------------
 ### HRi REST API Guidelines (การใช้งาน HRi API)
