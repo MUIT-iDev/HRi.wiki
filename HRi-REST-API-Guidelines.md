@@ -12,16 +12,16 @@
 
 ### API Endpoints:
    HRi API ต้อง Requestโดยใช้ URL ที่มีรูปแบบดังนี้:
-   
-     `https://hri-i.mahidol.ac.th/{odin/titan}/[...]`
+     
+      https://hri-i.mahidol.ac.th/{odin/titan}/[...]
 
    Odin API Endpoints:
 
-         `https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}
+      https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}
 
    Odin API Endpoints:
 
-    -
+      -
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
 1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key`
