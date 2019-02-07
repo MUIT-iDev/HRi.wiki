@@ -12,10 +12,10 @@
 
 ### API Endpoints
    HRi API ต้อง Requestโดยใช้ URL ที่มีรูปแบบดังนี้:<br/>
-      https://hri-i.mahidol.ac.th/{odin/titan}/[...]
+      `https://hri-i.mahidol.ac.th/{odin/titan}/`
 
-   Odin API Endpoints:<br/>
-      https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}
+   Titan API Endpoints:<br/>
+      `https://hri-i.mahidol.ac.th/titan/{class}/{versionNo}/{method}`
 
    Odin API Endpoints:<br/>
       -
