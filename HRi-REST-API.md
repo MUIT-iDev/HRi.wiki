@@ -1,4 +1,4 @@
-# HRi REST API for Developers 
+# HRi REST API 
    การใช้งาน HRi API สำหรับนักพัฒนาระบบ
 ### การลงทะเบียนขอรับ API Key
    ระบบที่ต้องการใช้ HRI API สามารถดำเนินขอรับ API Key การตามขั้นตอน ดังนี้
