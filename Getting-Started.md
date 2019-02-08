@@ -7,8 +7,9 @@
      * ชื่อระบบ 
      * ชื่อผู้ดูแลระบบ 
      * IP Address ของเครื่องขอใช้บริการ
- 2. รับ API Key เพื่อนำไป[เรียกใช้ HRi APIs](#วิธีการเรียกใช้-hri-api)</br>
- [ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)]
+ 2. รับ API Key เพื่อนำไปเรียกใช้ HRi APIs[ดูวิธีเรียกใช้ HRi APIs](#วิธีการเรียกใช้-hri-api) 
+
+ [ช่องทางการติดต่อลงทะเบียนขอรับ API Key [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)]
 
 ### API Endpoints
    HRi API ต้อง Request ด้วย URL ที่มีรูปแบบดังนี้:<br/>
@@ -20,7 +21,9 @@
    **Odin API Endpoints:**<br/>
       -
 
-### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
+### วิธีการเรียกใช้ HRi API
+
+วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) มีขั้นตอนดังนี้</br>
 1. ใช้ API Key ([ที่ลงทะเบียน](#การลงทะเบียนขอรับ-api-key))  Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key` 
 
     ตัวอย่าง:
