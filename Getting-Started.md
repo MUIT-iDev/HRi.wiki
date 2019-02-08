@@ -1,14 +1,14 @@
 ### HRi REST API Guidelines (การใช้งาน HRi API)
 # เริ่มต้นใช้งาน
-
+(#apikey-regis)
 ### การลงทะเบียนขอรับ API Key
-   ระบบที่ต้องการใช้ HRI API สามารถดำเนินการขอรับ API Key การตามขั้นตอน ดังนี้
+   ระบบที่ต้องการใช้ HRI APIs สามารถดำเนินการลงทะเบียนขอรับ API Key ตามขั้นตอน ดังนี้
  1. ติดต่อขอลงทะเบียนเพื่อรับ API Key กับทีมผู้พัฒนาระบบ HRi โดยระบุข้อมูลต่างๆ ประกอบด้วย
      * ชื่อระบบ 
      * ชื่อผู้ดูแลระบบ 
      * IP Address ของเครื่องขอใช้บริการ
-
- 2. ข้อมูลการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
+ 2. รับ API Key เพื่อนำไปเรียกใช้ HRi APIs
+ [ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)]
 
 ### API Endpoints
    HRi API ต้อง Request ด้วย URL ที่มีรูปแบบดังนี้:<br/>
@@ -21,7 +21,7 @@
       -
 
 ### วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) 
-1. ใช้ API Key ในการ Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key`
+1. ใช้ API Key ([ที่ลงทะเบียน](#apikey-regis))  Authorize เพื่อขอ Access Token ผ่าน URL: `https://jwt.mahidol.ac.th/v1/access/API_Key` 
 
     ตัวอย่าง:
  
