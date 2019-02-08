@@ -7,7 +7,7 @@
      * ชื่อระบบ 
      * ชื่อผู้ดูแลระบบ 
      * IP Address ของเครื่องขอใช้บริการ
- 2. รับ API Key เพื่อนำไปเรียกใช้ HRi APIs[ดูวิธีเรียกใช้ HRi APIs](#วิธีการเรียกใช้-hri-api) 
+ 2. รับ API Key เพื่อนำไปเรียกใช้ HRi APIs [(ดูวิธีเรียกใช้ HRi APIs)](#วิธีการเรียกใช้-hri-api) 
 
  [ช่องทางการติดต่อลงทะเบียนขอรับ API Key [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)]
 
