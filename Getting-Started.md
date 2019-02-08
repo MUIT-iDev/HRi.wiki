@@ -8,7 +8,7 @@
      * ชื่อผู้ดูแลระบบ 
      * IP Address ของเครื่องขอใช้บริการ
 
- 2. ช่องทางการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
+ 2. ข้อมูลการติดต่อ [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)
 
 ### API Endpoints
    HRi API ต้อง Request ด้วย URL ที่มีรูปแบบดังนี้:<br/>
