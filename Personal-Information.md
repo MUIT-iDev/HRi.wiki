@@ -42,7 +42,7 @@
 <hr />
 
 > # Personal Information API<br />
-### API ที่แสดงรายละเอียดข้อมูลบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
+#### API ที่แสดงรายละเอียดข้อมูลบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/information/v1/personal_profile</b></td></tr>
