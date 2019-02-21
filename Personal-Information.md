@@ -95,6 +95,140 @@
   </tr>
 </table></div>
 
+> ## ตัวอย่างการร้องขอข้อมูล
+<div width="100%"><table width="100%">
+  <tr><td bgcolor="red"><b>Path</b></td><td>/titan/information/v1/personal_profile</td></tr>
+  <tr><td><b>Method</b></td><td>POST</td></tr>
+  <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
+  <tr>
+    <td><b>Query data</b></td>
+    <td><div style="font-size: 16px">
+<pre>personal(personalId: "​2exxxxxyieo0bxxxxx") { 
+    personalId
+    titleZ
+    titleS
+    titleV
+    titleT
+    title
+    gender
+    firstName
+    middleName
+    lastName
+    firstNameEn
+    middleNameEn
+    lastNameEn
+    birthDate
+    birthCountry
+    birthPlace
+    nationality
+    nationalitySecond 
+    nationalityThird 
+    religious 
+    marital 
+    positions { 
+        id 
+        name 
+        fullname
+        ​startDate
+        type 
+        organization { 
+            id 
+            name 
+            fullname 
+            faculty { 
+                id 
+                name 
+                fullname 
+            } 
+        } 
+    } 
+}</code></pre></div>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Return data</b></td>
+    <td>
+<div><pre><code>
+{     
+    "​<strong>processId</strong>​": "4ea3d54a-xxxx-xxxx-xxxx-f2ff821c9be7",
+    "<strong>​process</strong>​": "informationControl[personal_profile]",
+    "​<strong>status​</strong>​": true,
+    "​<strong>message</strong>​​": null,
+    "​<strong>exception​</strong>​": null,
+    "<strong>​content​</strong>​": {
+        "personal": {
+            "personalId": "2exxxxxyieo0bxxxxx",
+            "titleZ": "ผศ.",
+            "titleS": "",
+            "titleV": "ดร.",
+            "titleT": "",
+            "title": "นาย",
+            "gender": "ชาย",
+            "firstName": "รอมชอม",
+            "middleName": null,
+            "lastName": "งานดี",
+            "firstNameEn": "ROMCHOM",
+            "middleNameEn": null,
+            "lastNameEn": "NGANDEE",
+            "birthDate": "1978-06-19",
+            "birthCountry": "Thailand",
+            "birthPlace": "กรุงเทพมหานคร", 
+            "nationality": "",
+            "nationalitySecond": "",
+            "nationalityThird": null,
+            "religious": "พุทธ",
+            "marital": "โสด",
+            "positions": [
+                {
+                    "id": "0o0",
+                    "name": "ผู้ช่วยศาสตราจารย์",
+                    "fullname": "Instructor",
+                    "startDate": "2018-04-09",
+                    "type": "Holder",
+                    "organization": {
+                        "id": "lkj",
+                        "name": "ภาควิชาสังคมศาสตร์",
+                        "fullname": "Department of Social Sicences",
+                        "faculty": {
+                            "id": "mnb",
+                            "name": "คณะสังคมศาสตร์และมนุษยศาสตร์",
+                            "fullname": "Faculty of Social Sciences and Humanities"
+                        }
+                    }
+                }, {
+                    "id": "u7y",
+                    "name": "รองอธิการบดีฝ่ายการสื่อสาร",
+                    "fullname": "Vice President of Communication",
+                    "startDate": "2018-09-15",
+                    "type": "รักษาการแทน",
+                    "organization": {
+                        "id": "001",
+                        "name": "มหาวิทยาลัยมหิดล",
+                        "fullname": "Mahidol University",
+                        "faculty": {
+                            "id": "001",
+                            "name": "มหาวิทยาลัยมหิดล",
+                            "fullname": "Mahidol University"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "<strong>​​stepprocess</strong>​​": "",
+    "<strong>​​processtime​</strong>​": {
+        "Days": 0,
+        "Hours": 0,
+        "Minutes": 0,
+        "Seconds": 1,
+        "Milliseconds": 397
+    }
+}
+</code></pre></div>
+    </td>
+    </td>
+  </tr>
+</table></div>
 
 
    
