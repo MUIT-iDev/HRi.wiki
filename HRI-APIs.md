@@ -8,6 +8,7 @@
  Odin API ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Odin API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
       
       1.1 Information
+          - [Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
 
       1.2 MasterData
 
