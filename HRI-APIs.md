@@ -18,7 +18,7 @@
   - [Family Information](https://github.com/MUIT-iDev/HRi/wiki/family-information)
   - [Important date Information](https://github.com/MUIT-iDev/HRi/wiki/important-date-information)
   - [Contract Information](https://github.com/MUIT-iDev/HRi/wiki/contract-information)
-
+  - [Education Information](https://github.com/MUIT-iDev/HRi/wiki/Education-information)
 - Master Data
   - [Title]()
 
