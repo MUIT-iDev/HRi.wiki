@@ -14,7 +14,7 @@
 | actionSubType | ประเภทย่อยของเหตุการณ์ |
 <hr />
 
-> # action transaction API<br />
+> # Action transaction API<br />
 #### API ที่แสดงรายละเอียดเหตุการณ์ของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
