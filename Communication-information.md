@@ -13,7 +13,7 @@
 | communicationContent| รายละเอียด|
 <hr />
 
-> # communication information API<br />
+> # Communication information API<br />
 #### 
 API ที่แสดงรายละเอียดการติดต่อของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
