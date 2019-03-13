@@ -33,7 +33,7 @@
   5. ข้อมูลเลขที่คำสั่ง: Appointment Data]()
     -   [5.1 appointment transaction](https://github.com/MUIT-iDev/HRi/wiki/5.1-appointment-transaction)
   6. ข้อมูลเหตุการณ์บุคลากร: Action Data
-    -   [6.1 action transaction]()
+    -   [6.1 action transaction](https://github.com/MUIT-iDev/HRi/wiki/6.1-action-transaction)
   7. ข้อมูลที่อยู่ของบุคลากร: Address Data
     -   [7.1 address information]()
   8. ข้อมูลติดต่อ: Communication Data
