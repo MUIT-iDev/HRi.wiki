@@ -26,7 +26,7 @@
 | jobTitle| |
 <hr />
 
-> # 9.1 family information API<br />
+> # family information API<br />
 #### API ที่แสดงรายละเอียดครอบครัวของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
