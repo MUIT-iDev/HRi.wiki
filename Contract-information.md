@@ -18,7 +18,7 @@
 | probationaryPeriodDate| วันที่สิ้นสุดทดลองงาน |
 <hr />
 
-> # contract information API<br />
+> # Contract information API<br />
 #### API ที่แสดงรายละเอียดสัญญาของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
