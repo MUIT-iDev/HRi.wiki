@@ -29,7 +29,7 @@
   3. ข้อมูลระดับการศึกษา: Education Data
     -   [3.1 education information]()
   4. ข้อมูลการลา: Leave Data
-    -   [4.1 leave transaction](https://github.com/MUIT-iDev/HRi/wiki/leave-Data)
+    -   [4.1 leave transaction](https://github.com/MUIT-iDev/HRi/wiki/leave-transaction)
   5. ข้อมูลเลขที่คำสั่ง: Appointment Data]()
     -   [5.1 appointment transaction]()
   6. ข้อมูลเหตุการณ์บุคลากร: Action Data
