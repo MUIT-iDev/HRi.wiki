@@ -34,7 +34,7 @@
 | detail3| รายละเอียดการติดต่อที่ 3 |
 <hr />
 
-> # 7.1 address information API<br />
+> # address information API<br />
 #### API ที่แสดงรายละเอียดที่อยู่ของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
