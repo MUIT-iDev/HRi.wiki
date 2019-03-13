@@ -10,11 +10,11 @@
 - Information
   -   [1.1 Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
 
-      1.2 MasterData
+      [1.2 oraganization personal information]
 
-      1.3 Tools
+      [1.3 Tools]
 
-      1.4 History
+      [1.4 History]
 
 ## 2 HRi Odin API 
  Titan API ทำหน้าที่ให้บริการแก่ระบบข้อมูลต้นทางในการส่งผ่านข้อมูลที่มีการปรับปรุงเพิ่มเติมเข้ามาในระบบ HRi 
