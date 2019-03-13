@@ -20,7 +20,7 @@
 | reasonType | ประเภทสาเหตุของคำสั่ง |
 <hr />
 
-> # 5.1 appointment transaction API<br />
+> # appointment transaction API<br />
 #### API ที่แสดงรายละเอียดประกาศคำสั่งของบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
