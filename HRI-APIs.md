@@ -31,7 +31,7 @@
   4. ข้อมูลการลา: Leave Data
     -   [4.1 leave transaction](https://github.com/MUIT-iDev/HRi/wiki/4.1-leave-transaction)
   5. ข้อมูลเลขที่คำสั่ง: Appointment Data]()
-    -   [5.1 appointment transaction]()
+    -   [5.1 appointment transaction](https://github.com/MUIT-iDev/HRi/wiki/5.1-appointment-transaction)
   6. ข้อมูลเหตุการณ์บุคลากร: Action Data
     -   [6.1 action transaction]()
   7. ข้อมูลที่อยู่ของบุคลากร: Address Data
