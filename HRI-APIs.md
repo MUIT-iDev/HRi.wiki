@@ -9,7 +9,7 @@
       
 - Information
   - [Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
-  - [Oraganization Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Organization-Personal-Information)
+  - [Organization Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Organization-Personal-Information)
 
 - Master Data
   - [Title]()
