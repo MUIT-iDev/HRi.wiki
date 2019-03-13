@@ -17,7 +17,7 @@
 
 <hr />
 
-> # 4.1 leave transaction API<br />
+> # leave transaction API<br />
 #### API ที่แสดงรายละเอียดการลา ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
