@@ -25,7 +25,7 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td><b>
   <pre><strong>{</strong>
-       name:</b>"your_organization_name"
+       <b>name:</b>"your_organization_name"
        <strong>}</strong><pre></tr>
 </table></div>
 
