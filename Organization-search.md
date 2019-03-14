@@ -26,7 +26,7 @@
   <tr><td><b>Query data</b></td><td><b>
   <pre>{</b>
        <b>name:</b>"your_organization_name"
-   }<pre></tr>
+  <b>}</b><pre></tr>
 </table></div>
 
 > ## ตัวอย่างการร้องขอข้อมูล
