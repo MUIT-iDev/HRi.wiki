@@ -23,93 +23,75 @@
   <tr><td><b>Path</b></td><td><b>/titan/tools/v1/search_organization</b></td></tr>
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
-  <tr><td><b>Query data</b></td><td><b>
+  <tr><td><b>Query data</b></td><td>
   <pre><code><strong>{
-       name:</strong>"your_organization_name"
-       <strong>}</strong>
+   name:</strong>"your_organization_name"
+<strong>}</strong>
   </pre></code></td></tr>
 </table></div>
 
 > ## ตัวอย่างการร้องขอข้อมูล
 <div width="100%"><table width="100%">
-  <tr><td bgolor="red"><b>Path</b></td><td>/titan/masterData/v1/organization_mu</td></tr>
+  <tr><td bgolor="red"><b>Path</b></td><td>/titan/tools/v1/search_organization</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
+  <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
+  <tr>
+    <td><b>Query data</b></td>
+    <td><div style="font-size: 16px">
+<pre>
+{
+     name: "วิศว"
+}</code></pre></div>
+    </td>
+  </tr>
   <tr>
     <td><b>Return data</b></td>
     <td>
 <div><pre><code>
 {     
-    "​<strong>processId</strong>​": "4fcd47f5-xxxx-xxxx-xxxx-270e337dcc0d",
-    "<strong>​process</strong>​": "masterControl[organization_mu]",
+    "​<strong>processId</strong>​": "3fcfa6d8-xxxx-xxxx-xxxx-5894f5286728",
+    "<strong>​process</strong>​": "toolsControl[search_organization]",
     "​<strong>status​</strong>​": true,
     "​<strong>message</strong>​​": null,
     "​<strong>exception​</strong>​": null,
-    "<strong>​content​</strong>​": {
-        "id": "baa",
-        "name": "มหาวิทยาลัยมหิดล",
-        "children": [
-            {
-                "id": "123",
-                "name": "คณะวิศวกรรมศาสตร์",
-                "children": [
-                    {
-                        "id": "cde",
-                        "name": "ภาควิชาวิศวกรรมเคมี",
-                        "children": null
-                    },
-                    {
-                        "id": "def",
-                        "name": "ภาควิชาวิศวกรรมไฟฟ้า",
-                        "children": null
-                    },
-                    {
-                        "id": "abc",
-                        "name": "สำนักงานคณบดี",
-                        "children": [
-                            {
-                                "id": "xyz",
-                                "name": "งานทรัพยากรบุคคล",
-                                "children": null
-                            },
-                            {
-                                "id": "1ab",
-                                "name": "งานเทคโนโลยีการศึกษาและสื่อสารองค์กร",
-                                "children": null
-                            },
-                            {
-                                "id": "cc2",
-                                "name": "งานกายภาพและสิ่งแวดล้อม",
-                                "children": null
-                            }
-                        ]
-                    },
-                    {
-                        "id": "543",
-                        "name": "สำนักงานประกันคุณภาพ",
-                        "children": null
-                    },
-                    {
-                        "id": "sdf",
-                        "name": "ศูนย์การจัดการโลจิสติกส์",
-                        "children": null
-                    },
-                    {
-                        "id": "kjh",
-                        "name": "กลุ่มสาขาวิชาเทคโนโลยีการจัดการระบบฯ",
-                        "children": null
-                    }
-                ]
-            },
-            .....
-        ]
-    },
+    "<strong>​content​</strong>​": [
+        {
+            "id": "123",
+            "name": "คณะวิศวกรรมศาสตร์"
+        },
+        {
+            "id": "mjb",
+            "name": "งานวิศวกรรมและกายภาพ"
+        },
+        {
+            "id": "12b",
+            "name": "ฝ่ายวิศวกรโรงงาน"
+        },
+        {
+            "id": "cde",
+            "name": "ภาควิชาวิศวกรรมเคมี"
+        },
+        {
+            "id": "nmb",
+            "name": "ศูนย์ข้อมูลและวิจัยทางวิศวกรรมศาสตร์"
+        },
+        {
+            "id": "678",
+            "name": "สาขาวิชาวิศวกรรมศาสตร์"
+        },
+        {
+            "id": "ccc",
+            "name": "หน่วยวิศวกรรมเครื่องมืออุปกรณ์การแพทย์"
+        },
+        …..
+    ],
     "<strong>​​stepprocess</strong>​​": "",
     "<strong>​​processtime​</strong>​": {
         "Days": 0,
         "Hours": 0,
         "Minutes": 0,
         "Seconds": 0,
-        "Milliseconds": 955
+        "Milliseconds": 726
     }
 }
 </code></pre></div>
