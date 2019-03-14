@@ -16,7 +16,7 @@
 
 <hr />
 
-> # organization MU API<br />
+> # Organization MU API<br />
 #### API ที่แสดงข้อมูลโครงสร้างส่วนงานทั้งหมดที่อยู่ภายใต้มหาวิทยาลัยมหิดล
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
@@ -28,7 +28,6 @@
 <div width="100%"><table width="100%">
   <tr><td bgcolor="red"><b>Path</b></td><td>/titan/masterData/v1/organization_mu</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
-  <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
   <tr>
     <td><b>Return data</b></td>
     <td>
