@@ -21,6 +21,7 @@
   - [Education Information](https://github.com/MUIT-iDev/HRi/wiki/Education-information)
 - Master Data
   - [Title]()
+  - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
 
 - Tools
   - [Search Person]()
