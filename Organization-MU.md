@@ -28,6 +28,9 @@
 <div width="100%"><table width="100%">
   <tr><td bgcolor="red"><b>Path</b></td><td>/titan/masterData/v1/organization_mu</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
+  <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
+  <tr>
+    <td><b>Query data</b></td>
   <tr>
     <td><b>Return data</b></td>
     <td>
