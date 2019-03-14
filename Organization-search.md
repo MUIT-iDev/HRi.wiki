@@ -24,7 +24,7 @@
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td><b>
-  <pre><code>"<strong>{
+  <pre><code><strong>{
        name:</strong>"your_organization_name"
        <strong>}</strong>
   </pre></code></td></tr>
