@@ -22,7 +22,7 @@
 - Master Data
   - [Title]()
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
-
+  - [Organization tree](https://github.com/MUIT-iDev/HRi/wiki/Organization-tree)
 - Tools
   - [Search Person]()
   - [Organiztion Search](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
