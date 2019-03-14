@@ -25,6 +25,7 @@
 
 - Tools
   - [Search Person]()
+  - [Organiztion Search](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
 
 - History
 
