@@ -24,7 +24,7 @@
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td><b><strong>{</strong>
-   name:</b>"your_organization_name"<strong>}</strong></td></tr>
+   <tr>name:</b>"your_organization_name"</tr><strong>}</strong></td></tr>
 </table></div>
 
 > ## ตัวอย่างการร้องขอข้อมูล
