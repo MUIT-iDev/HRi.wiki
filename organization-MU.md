@@ -30,47 +30,72 @@
   <tr><td><b>Method</b></td><td>POST</td></tr>
   <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
   <tr>
-    <td><b>Query data</b></td>
-    <td><div style="font-size: 16px">
-    </td>
-  </tr>
-  <tr>
     <td><b>Return data</b></td>
     <td>
 <div><pre><code>
 {     
-    "​<strong>processId</strong>​": "9f3ccf80-xxxx-xxxx-xxxx-d79dac075cb2",
-    "<strong>​process</strong>​": "informationControl[personal_leave]",
+    "​<strong>processId</strong>​": "4fcd47f5-xxxx-xxxx-xxxx-270e337dcc0d",
+    "<strong>​process</strong>​": "masterControl[organization_mu]",
     "​<strong>status​</strong>​": true,
     "​<strong>message</strong>​​": null,
     "​<strong>exception​</strong>​": null,
     "<strong>​content​</strong>​": {
-        "leaves": [
-           {
-                "startDate": "2017-05-14",
-                "endDate": "2017-06-02",
-                "acquireOn": "2017-05-14",
-                "leaveType": "ดูงานต่างประเทศ"
-            },
+        "id": "baa",
+        "name": "มหาวิทยาลัยมหิดล",
+        "children": [
             {
-                "startDate": "2016-04-02",
-                "endDate": "2016-04-29",
-                "acquireOn": "2016-04-02",
-                "leaveType": "ดูงานต่างประเทศ"
+                "id": "123",
+                "name": "คณะวิศวกรรมศาสตร์",
+                "children": [
+                    {
+                        "id": "cde",
+                        "name": "ภาควิชาวิศวกรรมเคมี",
+                        "children": null
+                    },
+                    {
+                        "id": "def",
+                        "name": "ภาควิชาวิศวกรรมไฟฟ้า",
+                        "children": null
+                    },
+                    {
+                        "id": "abc",
+                        "name": "สำนักงานคณบดี",
+                        "children": [
+                            {
+                                "id": "xyz",
+                                "name": "งานทรัพยากรบุคคล",
+                                "children": null
+                            },
+                            {
+                                "id": "1ab",
+                                "name": "งานเทคโนโลยีการศึกษาและสื่อสารองค์กร",
+                                "children": null
+                            },
+                            {
+                                "id": "cc2",
+                                "name": "งานกายภาพและสิ่งแวดล้อม",
+                                "children": null
+                            }
+                        ]
+                    },
+                    {
+                        "id": "543",
+                        "name": "สำนักงานประกันคุณภาพ",
+                        "children": null
+                    },
+                    {
+                        "id": "sdf",
+                        "name": "ศูนย์การจัดการโลจิสติกส์",
+                        "children": null
+                    },
+                    {
+                        "id": "kjh",
+                        "name": "กลุ่มสาขาวิชาเทคโนโลยีการจัดการระบบฯ",
+                        "children": null
+                    }
+                ]
             },
-            {
-                "startDate": "2014-10-30",
-                "endDate": "2014-11-28",
-                "acquireOn": "2014-10-31",
-                "leaveType": "ลาศึกษาต่างประเทศ"
-            },
-            {
-                "startDate": "2014-04-01",
-                "endDate": "2014-06-29",
-                "acquireOn": "2014-04-01",
-                "leaveType": "ลาศึกษาต่างประเทศ"
-            },
-            ...
+            .....
         ]
     },
     "<strong>​​stepprocess</strong>​​": "",
@@ -79,7 +104,7 @@
         "Hours": 0,
         "Minutes": 0,
         "Seconds": 0,
-        "Milliseconds": 822
+        "Milliseconds": 955
     }
 }
 </code></pre></div>
