@@ -26,7 +26,7 @@
   <tr>
     <td><b>Query data</b></td>
     <td><div style="font-size: 16px">
-<pre><code><strong><i>name:</i></strong>"your_organization_name"​<strong>") {</strong> 
+<pre><code><strong>{</tr>name:</strong>"your_organization_name"​</tr><strong>"{</strong> 
 <strong>}</strong></code></pre></div>
     </td>
   </tr>
