@@ -38,7 +38,7 @@
     <td><div style="font-size: 16px">
 <pre>
 <code>
-   <strong>organizationFaculty</strong>(<i>organizationId</i>:"cc2") {
+   <strong><i>organizationFaculty<i></strong>(<strong>organizationId</strong>:"cc2") {
      organizationId
      name
      fullname_TH
