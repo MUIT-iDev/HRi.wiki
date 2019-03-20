@@ -38,12 +38,12 @@
     <td><div style="font-size: 16px">
 <pre>
 <code>
-   organizationFaculty(organizationId:"cc2") {
-   organizationId
-   name
-   fullname_TH
-   fullname_EN
- }
+   <strong>organizationFaculty</strong>(<i>organizationId</i>:"cc2") {
+     organizationId
+     name
+     fullname_TH
+     fullnam_EN
+  }
 </code>
 </pre></div>
     </td>
