@@ -55,27 +55,27 @@
       <pre>
         <code>
 {
-  " processId ": "9a08015b-xxxx-xxxx-xxxx-51c30776f3e9",
-  " process ": "masterControl[organization_data]",
-  " status ": true,
-  " message ": null,
-  " exception ": null,
-  " content ": {
-  "organizationFaculty": {
+  "<strong>processId</strong>": "9a08015b-xxxx-xxxx-xxxx-51c30776f3e9",
+  "<strong>process</strong>": "masterControl[organization_data]",
+  "<strong>status</strong>": true,
+  "<strong>message</strong>": null,
+  "<strong>exception</strong>": null,
+  "<strong>content</strong>": {
+  "<strong>organizationFaculty"</strong>: {
     "organizationId": "123",
     "name": "คณะวิศวกรรมศาสตร์",
     "fullname_TH": "",
     "fullname_EN": "Faculty of Engineering"
   }
 },
-" stepprocess ":",
-" processtime ": {
-"Days": 0,
-"Hours": 0,
-"Minutes": 0,
-"Seconds": 0,
-"Milliseconds": 820
-}
+"<strong>stepprocess</strong>":",
+"<strong>processtime</strong>": {
+    "Days": 0,
+    "Hours": 0,
+    "Minutes": 0,
+    "Seconds": 0,
+    "Milliseconds": 820
+   }
 }
          </code>
         </pre>
