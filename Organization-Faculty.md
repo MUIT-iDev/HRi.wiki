@@ -38,79 +38,48 @@
     <td><div style="font-size: 16px">
 <pre>
 <code>
-organizationFaculty(organizationId:"cc2") {
-organizationId
-name
-fullname_TH
-fullname_EN
-}</code></pre></div>
+   organizationFaculty(organizationId:"cc2") {
+   organizationId
+   name
+   fullname_TH
+   fullname_EN
+ }
+</code>
+</pre></div>
     </td>
   </tr>
   <tr>
     <td><b>Return data</b></td>
     <td>
-<div><pre><code>
-{     
-    "​<strong>processId</strong>​": "7b5ba0ac-xxxx-xxxx-xxxx-cee54c71a831",
-    "<strong>​process</strong>​": "masterControl[organization_family]",
-    "​<strong>status​</strong>​": true,
-    "​<strong>message</strong>​​": null,
-    "​<strong>exception​</strong>​": null,
-    "<strong>​content​</strong>​": [
-         [      
-            {
-                "id": "123",
-                "name": "คณะวิศวกรรมศาสตร์"
-            },
-            {
-                "id": "abc",
-                "name": "สำนักงานคณบดี"
-            },
-            {
-                "id": "xyz",
-                "name": "งานทรัพยากรบุคคล"
-            }
-        ],
-        [
-            {
-                "id": "123",
-                "name": "คณะวิศวกรรมศาสตร์"
-            },
-            {
-                "id": "abc",
-                "name": "สำนักงานคณบดี"
-            },
-            {
-                "id": "1ab",
-                "name": "งานเทคโนโลยีการศึกษาและสื่อสารองค์กร"
-            }
-        ],
-        [
-            {
-                "id": "123",
-                "name": "คณะวิศวกรรมศาสตร์"
-            },
-            {
-                "id": "abc",
-                "name": "สำนักงานคณบดี"
-            },
-            {
-                "id": "cc2",
-                "name": "งานกายภาพและสิ่งแวดล้อม"
-            }
-        ]
-    ],
-    "<strong>​​stepprocess</strong>​​": "",
-    "<strong>​​processtime​</strong>​": {
-        "Days": 0,
-        "Hours": 0,
-        "Minutes": 0,
-        "Seconds": 0,
-        "Milliseconds": 847
-    }
+     <div>
+      <pre>
+        <code>
+{
+  " processId ": "9a08015b-xxxx-xxxx-xxxx-51c30776f3e9",
+  " process ": "masterControl[organization_data]",
+  " status ": true,
+  " message ": null,
+  " exception ": null,
+  " content ": {
+  "organizationFaculty": {
+    "organizationId": "123",
+    "name": "คณะวิศวกรรมศาสตร์",
+    "fullname_TH": "",
+    "fullname_EN": "Faculty of Engineering"
+  }
+},
+" stepprocess ":",
+" processtime ": {
+"Days": 0,
+"Hours": 0,
+"Minutes": 0,
+"Seconds": 0,
+"Milliseconds": 820
 }
-</code></pre></div>
-    </td>
+}
+         </code>
+        </pre>
+      </div>
     </td>
   </tr>
 </table></div>
