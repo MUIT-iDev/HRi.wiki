@@ -24,6 +24,7 @@
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
   - [Organization tree](https://github.com/MUIT-iDev/HRi/wiki/Organization-tree)
   - [Organization family](https://github.com/MUIT-iDev/HRi/wiki/Organization-family)
+  - [Organization facuty](https://github.com/MUIT-iDev/HRi/wiki/Organization-Faculty)
 - Tools
   - [Search Person]()
   - [Organiztion Search](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
