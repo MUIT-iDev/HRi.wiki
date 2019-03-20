@@ -1,10 +1,8 @@
-# Organization Data: ข้อมูลโครงสร้างองค์กร
+#  Master Data - Organization Faculty: ข้อมูลหลักส่วนโครงสร้างส่วนงาน
 
-ข้อมูลโครงสร้างองค์กร ซึ่งประกอบไปด้วย
+ข้อมูลหลักส่วนโครงสร้างส่วนงาน ซึ่งประกอบไปด้วย
 - ชื่อส่วนงาน
 - รหัสส่วนงาน
-
-โครงสร้างสำหรับการดึงข้อมูล organization จะประกอบไปด้วย ประเภทของข้อมูลที่ต้องการ ส่วนของการส่งพารามิเตอร์ organizationId ที่เป็นค่า HRi ID ของส่วนงานนั้น และฟิลด์ข้อมูลต่างๆ ที่ต้องการ โดยใช้เทคโนโลยี GraphQL ซึ่งผู้ใช้สามารถเลือกได้ว่าต้องการข้อมูลฟิลด์ใดบ้าง โดยมีรายละเอียดดังนี้
 
 
 | Name | Description |
@@ -16,11 +14,11 @@
 
 <hr />
 
-> # Organization family API<br />
-#### API ที่ใช้แสดงข้อมูลส่วนงานที่อยู่ภายใต้ส่วนงาน 1 level และย้อนกลับขึ้นไปจนถึง faculty ด้วยรหัสส่วนงาน แสดงข้อมูลเป็น array ของสายความสัมพันธ์จากบนลงล่าง
+> # Organization faculty API<br />
+#### API ที่ใช้แสดงข้อมูล faculty ด้วยรหัสส่วนงาน
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
-  <tr><td><b>Path</b></td><td><b>/titan/masterData/v1/organization_family</b></td></tr>
+  <tr><td><b>Path</b></td><td><b>/titan/masterData/v1/organization_data</b></td></tr>
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
@@ -32,15 +30,19 @@
 
 > ## ตัวอย่างการร้องขอข้อมูล
 <div width="100%"><table width="100%">
-  <tr><td bgolor="red"><b>Path</b></td><td>/titan/masterData/v1/organization_tree</td></tr>
+  <tr><td bgolor="red"><b>Path</b></td><td>/titan/masterData/v1/organization_data</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
   <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
   <tr>
     <td><b>Query data</b></td>
     <td><div style="font-size: 16px">
 <pre>
-{
-   organizationId: "abc"
+<code>
+organizationFaculty(organizationId:"cc2") {
+organizationId
+name
+fullname_TH
+fullname_EN
 }</code></pre></div>
     </td>
   </tr>
