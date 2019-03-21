@@ -1,5 +1,5 @@
 > # Organization Neighbor API<br />
-#### API ที่ใช้แสดงข้อมูลส่วนงานที่อยู่เหนือขึ้นไป 1 level ด้วยรหัสส่วนงาน
+#### API ที่ใช้แสดงข้อมูลส่วนงานที่อยู่ระดับเดียวกันภายใต้ส่วนงานแม่ ด้วยรหัสส่วนงาน แสดงเป็น list ข้อมูลของส่วนงาน
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/masterData/v1/organization_data</b></td></tr>
