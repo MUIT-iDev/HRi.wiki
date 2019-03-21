@@ -56,7 +56,7 @@
     "fullname_EN": "Office of the Dean"
   }
 },
-"<strong>stepprocess</strong>":",
+"<strong>stepprocess</strong>":"",
 "<strong>processtime</strong>": {
     "Days": 0,
     "Hours": 0,
