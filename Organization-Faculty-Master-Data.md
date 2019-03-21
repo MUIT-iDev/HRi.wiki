@@ -1,4 +1,4 @@
-# Organization faculty: ข้อมูลหลักโครงสร้างส่วนงาน
+# Organization Faculty: ข้อมูลหลักโครงสร้างส่วนงาน
 
 ข้อมูลหลักส่วนโครงสร้างส่วนงาน ซึ่งประกอบไปด้วย
 - ชื่อส่วนงาน
@@ -14,8 +14,8 @@
 
 <hr />
 
-> # Organization faculty API<br />
-#### API ที่ใช้แสดงข้อมูล faculty ด้วยรหัสส่วนงาน
+> # Organization Faculty API<br />
+#### API ที่ใช้แสดงข้อมูล Faculty ด้วยรหัสส่วนงาน
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/masterData/v1/organization_data</b></td></tr>
@@ -68,7 +68,7 @@
     "fullname_EN": "Faculty of Engineering"
   }
 },
-"<strong>stepprocess</strong>":",
+"<strong>stepprocess</strong>":"",
 "<strong>processtime</strong>": {
     "Days": 0,
     "Hours": 0,
