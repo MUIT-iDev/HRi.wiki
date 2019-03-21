@@ -7,7 +7,7 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
   <pre><code>
-     <strong><i>organizationParent</i></strong> (<strong>organizationId</<strong>:"your_organization_id") <strong>{</strong>
+     <strong><i>organizationParent</i></strong> (<strong>organizationId</strong>:"your_organization_id") <strong>{</strong>
           organizationId
           name
           fullname_TH
