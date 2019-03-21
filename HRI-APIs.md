@@ -25,6 +25,7 @@
   - [Organization tree](https://github.com/MUIT-iDev/HRi/wiki/Organization-tree)
   - [Organization family](https://github.com/MUIT-iDev/HRi/wiki/Organization-family)
   - [Organization faculty](https://github.com/MUIT-iDev/HRi/wiki/Organization-Faculty-Master-Data)
+  - [Organization Parent](https://github.com/MUIT-iDev/HRi/wiki/Organization-Parent-Master-Data)
 - Tools
   - [Search Person]()
   - [Organiztion Search](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
