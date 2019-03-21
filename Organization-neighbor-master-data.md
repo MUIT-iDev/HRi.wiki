@@ -70,7 +70,7 @@
             }
         ]
 },
-"<strong>stepprocess</strong>":",
+"<strong>stepprocess</strong>":"",
 "<strong>processtime</strong>": {
     "Days": 0,
     "Hours": 0,
