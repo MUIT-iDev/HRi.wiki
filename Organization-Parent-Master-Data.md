@@ -1,4 +1,4 @@
-> # Organization faculty API<br />
+> # Organization Parent API<br />
 #### API ที่ใช้แสดงข้อมูลส่วนงานที่อยู่เหนือขึ้นไป 1 level ด้วยรหัสส่วนงาน
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
