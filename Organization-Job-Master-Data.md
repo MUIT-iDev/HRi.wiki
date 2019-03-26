@@ -9,11 +9,10 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
   <pre><code>
-     <strong>{</strong>
+   <strong>{</strong>
        <strong>organizationId</strong>: "your_organization_id",
        <strong>name</strong>: "your_position_name"
-<strong>}</strong>
-</strong>
+   <strong>}</strong>
   </pre></code></td></tr>
 </table></div>
 
