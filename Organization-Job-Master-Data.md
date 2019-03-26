@@ -27,7 +27,7 @@
     <td><div style="font-size: 16px">
 <pre>
 <code>
-   {
+ {
        organizationId: "1ab",
        name: "นักวิชาการ"
  }
@@ -41,7 +41,7 @@
      <div>
       <pre>
         <code>
-  {
+ {
     "<strong>processId</strong>": "71be6420-xxxx-xxxx-xxxx-0de89226f8cc",
     "<strong>process</strong>": "masterControl[organization_job]",
     "<strong>status</strong>": true,
@@ -74,7 +74,6 @@
         "Milliseconds": 849
     }
 }
-
          </code>
         </pre>
       </div>
