@@ -10,6 +10,7 @@
 - Information
   - [Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
   - [Organization Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Organization-Personal-Information)
+  - [Education Information](https://github.com/MUIT-iDev/HRi/wiki/Education-information)
   - [Leave Information](https://github.com/MUIT-iDev/HRi/wiki/leave-transaction)
   - [Appointment Information](https://github.com/MUIT-iDev/HRi/wiki/appointment-transaction)
   - [Action Information](https://github.com/MUIT-iDev/HRi/wiki/action-transaction)
@@ -18,7 +19,6 @@
   - [Family Information](https://github.com/MUIT-iDev/HRi/wiki/family-information)
   - [Important date Information](https://github.com/MUIT-iDev/HRi/wiki/important-date-information)
   - [Contract Information](https://github.com/MUIT-iDev/HRi/wiki/contract-information)
-  - [Education Information](https://github.com/MUIT-iDev/HRi/wiki/Education-information)
 - Master Data
   - [Title]()
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
