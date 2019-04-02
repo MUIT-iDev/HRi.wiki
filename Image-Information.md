@@ -28,9 +28,9 @@
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/information/v1/image_data</b></td></tr>
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
-  <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
+  <tr><td valign="top"><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr>
-    <td><b>Query data</b></td>
+    <td valign="top"><b>Query data</b></td>
     <td><div style="font-size: 16px">
 <pre><code><strong><i>images</i>(personalId: "​</strong>personal_HRi_id​<strong>") {</strong> 
     personalId
@@ -50,9 +50,9 @@
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td>/titan/information/v1/image_data</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
-  <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
+  <tr><td valign="top"><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
   <tr>
-    <td><b>Query data</b></td>
+    <td valign="top"><b>Query data</b></td>
     <td><div style="font-size: 16px">
 <pre>images(personalId: "​2exxxxxyieo0bxxxxx") { 
     personalId
@@ -67,7 +67,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>Return data</b></td>
+    <td valign="top"><b>Return data</b></td>
     <td>
 <div><pre><code>
 {     
