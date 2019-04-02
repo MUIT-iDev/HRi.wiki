@@ -19,6 +19,8 @@
   - [Family Information](https://github.com/MUIT-iDev/HRi/wiki/family-information)
   - [Important date Information](https://github.com/MUIT-iDev/HRi/wiki/important-date-information)
   - [Contract Information](https://github.com/MUIT-iDev/HRi/wiki/contract-information)
+  - [Image Information](https://github.com/MUIT-iDev/HRi/wiki/Image-Information)
+  - [Image Content](https://github.com/MUIT-iDev/HRi/wiki/Image-Content)
 - Master Data
   - [Title]()
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
@@ -32,7 +34,7 @@
   - [Image Type](https://github.com/MUIT-iDev/HRi/wiki/Image-Type)
 - Tools
   - [Search Person]()
-  - [Organiztion Search](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
+  - [Search Organization](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
 
 - History
 
