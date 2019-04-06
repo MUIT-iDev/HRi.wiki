@@ -19,7 +19,7 @@
      `{base_URL}/titan/{class}/{versionNo}/{method}  `
 
    **Odin API Endpoints:**<br/>
-      -
+     `{base_URL}/odin/{class}/{versionNo}/{method}  `
 
 ### วิธีการเรียกใช้ HRi API
 
