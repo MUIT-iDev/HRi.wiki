@@ -13,7 +13,7 @@
 
 ### API Endpoints
    HRi API ต้อง Request ด้วย URL ที่มีรูปแบบดังนี้:<br/>
-     `{base_URL}/{odin/titan}/ `
+     `{base_URL}/{odin|titan}/ `
 
    **Titan API Endpoints:**<br/>
      `{base_URL}/titan/{class}/{versionNo}/{method}  `
