@@ -5,7 +5,7 @@
 
 
 ## 1 HRi Titan API 
- Odin API ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Odin API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
+ Titan API ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Titan API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
       
 - Information
   - [Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
@@ -39,5 +39,6 @@
 - History
 
 ## 2 HRi Odin API 
- Titan API ทำหน้าที่ให้บริการแก่ระบบข้อมูลต้นทางในการส่งผ่านข้อมูลที่มีการปรับปรุงเพิ่มเติมเข้ามาในระบบ HRi 
+ Odin API ทำหน้าที่ให้บริการแก่ระบบข้อมูลต้นทางในการส่งผ่านข้อมูลที่มีการปรับปรุงเพิ่มเติมเข้ามาในระบบ HRi
+- [Image Information](https://github.com/MUIT-iDev/HRi/wiki/Save-Image-Information)
      
