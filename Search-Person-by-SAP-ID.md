@@ -15,6 +15,7 @@
 | Name | Description |
 | --- | --- |
 | personalId | รหัสของบุคลากร มีรูปแบบข้อมูลเป็น string 18 หลัก ประกอบด้วยตัวเลขและตัวอักษรภาษาอังกฤษ |
+| sapId | รหัสของบุคลากร จากระบบ SAP |
 | firstName | ชื่อ ภาษาไทย |
 | lastName | นามสกุล ภาษาไทย |
 | firstNameEn | ชื่อ ภาษาอังกฤษ |
@@ -32,7 +33,7 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
   <pre><code><strong>{
-   sapId:</strong> "your_organization_name"
+   sapId:</strong> ["sap_id_1", "sap_id_2", ...],
    <strong>source:</strong> "source_code"
 <strong>}</strong>
   </pre></code></td></tr>
@@ -48,7 +49,7 @@
     <td><div style="font-size: 16px">
 <pre>
 {
-     sapId: "0123456789",
+     sapId: ["0123456789", "0987654321"],
      source: "MU"
 }</code></pre></div>
     </td>
@@ -66,11 +67,21 @@
     "<strong>​content​</strong>​": [
         {
             "personalId": "xxxxxxf99indxxxxxx",
+            "sapId": "0123456789",
             "firstName": "ดวงใจ",
             "lastName": "ภุมริน",
             "firstNameEn": "DONGJAI",
             "lastNameEn": "PUMRIN",
             "position": "อาจารย์"
+        },
+        {
+            "personalId": "xxxxxxr0xv0ixxxxxx",
+            "sapId": "0987654321",
+            "firstName": "บุษบา",
+            "lastName": "รำไพ",
+            "firstNameEn": "BUSSABA",
+            "lastNameEn": "RUMPAI",
+            "position": "ผู้ช่วยศาสตราจารย์"
         }
     ],
     "<strong>​​stepprocess</strong>​​": "",
