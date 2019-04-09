@@ -19,7 +19,7 @@
 
 > # Save Image Information API<br />
 #### API ที่ใช้นำเข้าข้อมูลรูปภาพของบุคลากรที่มีการปรับปรุง เข้าสู่ระบบ HRi และแสดงผลลัพธ์ที่ได้กลับไปยังผู้ใช้งาน
-> ## วิธีการร้องขอ
+> ## วิธีการนำเข้า
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/odin/image/v1/setData</b></td></tr>
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
@@ -44,7 +44,7 @@
   </pre></code></td></tr>
 </table></div>
 
-> ## ตัวอย่างการร้องขอข้อมูล
+> ## ตัวอย่างการนำเข้าข้อมูล
 <div width="100%"><table width="100%">
   <tr><td bgolor="red"><b>Path</b></td><td>/odin/image/v1/setData</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
@@ -85,9 +85,48 @@
     <td><b>Return data</b></td>
     <td>
 <div><pre><code>
-
+{
+    "processId": "8c4dfb86-xxxx-xxxx-xxxx-4e4366d66492",
+    "process": "imageControl[setData]",
+    "status": true,
+    "message": null,
+    "exception": null,
+    "content": [
+        {
+            "personalId": "2exxxxxyieo0bxxxxx",
+            "imageId": "1cc2e4c3-xxxx-xxxx-xxxx-0148f1d439ac",
+            "imageTypeId": "ca"
+        },
+        {
+            "personalId": "2exxxxxyieo0bxxxxx",
+            "imageId": "722e01a9-xxxx-xxxx-xxxx-16930456473f",
+            "imageTypeId": "ba"
+        }
+    ],
+    "stepprocess": "",
+    "processtime": {
+        "Days": 0,
+        "Hours": 0,
+        "Minutes": 0,
+        "Seconds": 1,
+        "Milliseconds": 604
+    }
+}
 </code></pre></div>
     </td>
     </td>
   </tr>
 </table></div>
+
+> ## รายละเอียดฟิลด์ข้อมูลที่คืนกลับจากระบบ
+<div width="100%"><table width="100%">
+  <tr><td><b>processId</b></td><td>รหัสการทำงาน</td></tr>
+  <tr><td><b>process</b></td><td>ชื่อ interface ฟังก์ชันในการทำงาน</td></tr>
+  <tr><td><b>status</b></td><td>สถานะการทำงาน [true: ทำงานถูกต้อง, false: การทำงานผิดพลาด]</td></tr>
+  <tr><td><b>message</b></td><td>ข้อความหรือรหัสข้อผิดพลาดจากระบบ</td></tr>
+  <tr><td><b>exception</b></td><td>ข้อผิดพลาดที่เกิดขึ้น</td></tr>
+  <tr><td><b>content</b></td><td>ข้อมูลที่ได้จากการนำเข้าระบบ</td></tr>
+  <tr><td><b>stepprocess</b></td><td>ลำดับการทำงานของระบบ</td></tr>
+  <tr><td><b>processtime</b></td><td>ระยะเวลาการทำงานของระบบ แยกเป็น จำนวนวัน ชั่วโมง นาที วินาที และมิลลิวินาที</td></tr>
+</table>
+</div>
