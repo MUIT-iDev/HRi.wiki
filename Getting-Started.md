@@ -24,12 +24,12 @@
 ### วิธีการเรียกใช้ HRi API
 
 วิธีการเรียกใช้ HRi API (โดยใช้ Access Token) มีขั้นตอนดังนี้</br>
-1. ใช้ API Key ([ที่ลงทะเบียน](#การลงทะเบียนขอรับ-api-key))  Authorize เพื่อขอ Access Token ผ่าน URL:`https://jwt.mahidol.ac.th/v1/access/API_Key` 
+1. ใช้ API Key ([ที่ลงทะเบียน](#การลงทะเบียนขอรับ-api-key))  Authorize เพื่อขอ Access Token ผ่าน URL:`{server}/v1/access/API_Key` 
 
     ##### ตัวอย่าง:
 
 ```http
-   GET https://jwt.mahidol.ac.th/v1/access/xxxxxxxxx
+   GET {server}/v1/access/xxxxxxxxx
 ```
 2. ระบุ Access Token ไว้ในส่วน Header ของ URL: HRi APIs เพื่อ Verify การเรียกใช้ข้อมูลจากระบบ HRi
 
