@@ -54,4 +54,5 @@
 
 **Request API Flow Diagram:**
 
- ![](https://raw.githubusercontent.com/MUIT-iDev/HRi/master/source/images/HRi%20System%20get%20data%20process-Page-1%20for%20App.jpg)
+ ![](https://github.com/MUIT-iDev/HRi/blob/master/source/images/HRi%20System%20get%20data%20process-Page-1%20for%20Public%20(1).jpg)
+
