@@ -34,6 +34,7 @@
   - [Image Type](https://github.com/MUIT-iDev/HRi/wiki/Image-Type)
 - Tools
   - [Search Person by SAP ID](https://github.com/MUIT-iDev/HRi/wiki/Search-Person-by-SAP-ID)
+  - [Search Person by ID](https://github.com/MUIT-iDev/HRi/wiki/Search-Person-by-ID)
   - [Search Organization](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
 
 - History
