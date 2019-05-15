@@ -13,7 +13,7 @@
 | width | <i>ข้อมูลภายในลิสต์รายการ</i> ความกว้างของรูปภาพ หน่วยเป็นพิกเซล |
 | height | <i>ข้อมูลภายในลิสต์รายการ</i> ความสูงของรูปภาพ หน่วยเป็นพิกเซล |
 | extension | <i>ข้อมูลภายในลิสต์รายการ</i> นามสกุลรูปภาพ |
-| content | <i>ข้อมูลภายในลิสต์รายการ</i> ไบนาลี่ของรูปภาพที่ได้จากการเข้ารหัสแบบ base64 มีรูปแบบเป็น data:image_mime_type;base64,image_base64 |
+| content | <i>ข้อมูลภายในลิสต์รายการ</i> ไบนาลี่ของรูปภาพที่ได้จากการเข้ารหัสแบบ base64 |
 
 <hr />
 
@@ -36,7 +36,7 @@
          <strong>width:</strong> "image_width",
          <strong>height:</strong> "image_height",
          <strong>extension:</strong> "image_file_extension",
-         <strong>content:</strong> "data:image_mime_type;base64,image_base64"
+         <strong>content:</strong> "image_base64"
       },
       .....
 <strong>   ]
@@ -64,7 +64,7 @@
          width: "357",
          height: "425",
          extension: "jpg",
-         content: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAA...."
+         content: "/9j/4AAQSkZJRgABAQAAAQABAA...."
       },
       {
          personalId: "2exxxxxyieo0bxxxxx",
@@ -74,7 +74,7 @@
          width: "700",
          height: "1000",
          extension: "jpg",
-         content: "data:image/jpeg;base64,/9j/2luZyBJSkcgSlBFRyB2...."
+         content: "/9j/2luZyBJSkcgSlBFRyB2...."
       },
       .....
    ]
