@@ -21,6 +21,8 @@
   - [Contract Information](https://github.com/MUIT-iDev/HRi/wiki/contract-information)
   - [Image Information](https://github.com/MUIT-iDev/HRi/wiki/Image-Information)
   - [Image Content](https://github.com/MUIT-iDev/HRi/wiki/Image-Content)
+  - [Image Content by Image ID](https://github.com/MUIT-iDev/HRi/wiki/Image-Content-by-Image-ID)
+  - [Image Preview by Image ID](https://github.com/MUIT-iDev/HRi/wiki/Image-Preview-by-Image-ID)
 - Master Data
   - [Title]()
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
