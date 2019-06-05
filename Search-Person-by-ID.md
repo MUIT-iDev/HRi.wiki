@@ -1,9 +1,7 @@
 # Search Personal Data by ID: ค้นหาข้อมูลบุคลากรด้วย ID
 
 ข้อมูลบุคลากร ซึ่งประกอบไปด้วย
-- ชื่อ-นามสกุล ภาษาไทย
-- ชื่อ-นามสกุล ภาษาอังกฤษ
-- ตำแหน่ง
+- รหัสบุคลากร
 
 การค้นหาข้อมูลบุคลากรด้วยการส่งพารามิเตอร์ที่เป็นลิสต์ของ ID และรหัสต้นทางของข้อมูล SAP ได้แก่
 - MU: SAP ส่วนกลาง (มหิดล ศาลายา)
@@ -14,14 +12,13 @@
 
 | Name | Description |
 | --- | --- |
-| Id | รหัสของบุคลากร ที่ทำการร้องขอข้อมูลเข้ามา |
-| firstName | ชื่อ ภาษาไทย |
-| lastName | นามสกุล ภาษาไทย |
+| refNo | เลขที่อ้างอิงชุดข้อมูล |
+| personalId | รหัสของบุคลากร มีรูปแบบข้อมูลเป็น string 18 หลัก ประกอบด้วยตัวเลขและตัวอักษรภาษาอังกฤษ |
 
 <hr />
 
 > # Search Personal Data by ID API<br />
-#### API ที่ใช้ค้นหาข้อมูลบุคลากร ด้วยลิสต์ของ ID และรหัสต้นทางข้อมูล และแสดงข้อมูลเป็น list ที่ได้จากการค้นหา
+#### API ที่ใช้ค้นหาข้อมูลบุคลากร ด้วย ID ในรูปแบบต่างๆ พร้อมกับเลขที่อ้างอิงชุดข้อมูล และแสดงข้อมูลเป็น list ที่ได้จากการค้นหา
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/tools/v1/find_staff</b></td></tr>
@@ -29,13 +26,21 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
   <pre><code><strong>{
-     data: [</strong>
-          {
-               <strong>source:</strong> "source_code",
-               <strong>id:</strong> ["sapID", "personalID", "passSport", .....]
-          },
-          .....
-     <strong>]
+   people: [</strong>
+      {
+         <strong>pid:</strong> ["personal_id", .....],
+         <strong>sap:</strong> [
+            { 
+               <strong>id:</strong> "sap_id",
+               <strong>source:</strong> "source_code"
+            },
+            .....
+         ],
+         <strong>passport:</strong> ["passport", .....],
+         <strong>refNo:</strong> "reference_no"
+      },
+      .....
+   <strong>]
 }</strong></code></pre></td></tr>
 </table></div>
 
@@ -49,16 +54,21 @@
     <td><div style="font-size: 16px">
 <pre>
 {
-     data: [
-          {
-               source:"MU",
-               id:["55123456"]
-          },
-          {
-               source:"MU",
-               id:["12345678", "1-2345-67890-01-2"]
-          }
-     ]
+   people: [
+      {
+         pid: ["1-2345-6789-01-2"],
+         refNo: "1"
+      },
+      {
+         sap: [
+            { 
+               id: "12345678",
+               source: "MU"
+            },
+         ],
+         refNo: "2"
+      }
+   ]
 }</code></pre></div>
     </td>
   </tr>
@@ -74,22 +84,16 @@
     "​<strong>exception​</strong>​": null,
     "<strong>​content​</strong>​": [
         {
-            "personalId": "xxxxxxf99indxxxxxx",
-            "sapId": "0123456789",
-            "firstName": "ดวงใจ",
-            "lastName": "ภุมริน",
-            "firstNameEn": "DONGJAI",
-            "lastNameEn": "PUMRIN",
-            "position": "อาจารย์"
+            "refNo": "1",
+            "personalId": [
+                "xxxxxxtkf3itxxxxxx"
+            ]
         },
         {
-            "personalId": "xxxxxxr0xv0ixxxxxx",
-            "sapId": "0987654321",
-            "firstName": "บุษบา",
-            "lastName": "รำไพ",
-            "firstNameEn": "BUSSABA",
-            "lastNameEn": "RUMPAI",
-            "position": "ผู้ช่วยศาสตราจารย์"
+            "refNo": "2",
+            "personalId": [
+                "xxxxxx5tsuzbxxxxxx"
+            ]
         }
     ],
     "<strong>​​stepprocess</strong>​​": "",
