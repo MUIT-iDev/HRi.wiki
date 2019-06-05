@@ -4,7 +4,6 @@
 
 | Name | Description |
 | --- | --- |
-| token | รหัสของแหล่งข้อมูลต้นทางที่ทางผู้ดูแลระบบ HRi สร้างให้ |
 | data | รายการข้อมูลที่ต้องการปรับปรุง โดยโครงสร้างเป็นลิสต์รายการ และรายละเอียดข้อมูลที่จะส่ง |
 | personalId | <i>ข้อมูลภายในลิสต์รายการ</i> มีรูปแบบข้อมูลเป็น string 18 หลัก ประกอบด้วยตัวเลขและตัวอักษรภาษาอังกฤษ |
 | imageTypeId | <i>ข้อมูลภายในลิสต์รายการ</i> รหัสประเภทของรูปภาพ |
@@ -26,7 +25,6 @@
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr><td><b>Query data</b></td><td>
   <pre><code><strong>{
-   token:</strong> "your_system_token"
    <strong>data: [</strong>
       {
          <strong>personalId:</strong> "personal_HRi_id",
@@ -54,7 +52,6 @@
     <td><div style="font-size: 16px">
 <pre>
 {
-   token: "8d1xxx-xxxx-xxa9235c",
    data: [
       {
          personalId: "2exxxxxyieo0bxxxxx",
