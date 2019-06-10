@@ -9,6 +9,7 @@
       
 - Information
   - [Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
+  - [Personal Type](https://github.com/MUIT-iDev/HRi/wiki/Personal-Type)
   - [Organization Personal Information](https://github.com/MUIT-iDev/HRi/wiki/Organization-Personal-Information)
   - [Education Information](https://github.com/MUIT-iDev/HRi/wiki/Education-information)
   - [Leave Information](https://github.com/MUIT-iDev/HRi/wiki/leave-transaction)
