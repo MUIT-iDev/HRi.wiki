@@ -44,7 +44,6 @@ API ที่แสดงรายละเอียดการติดต่�
 <pre>communications(personalId: "​2exxxxxyieo0bxxxxx") { 
         communicationType
 	communicationContent
-
 }</code></pre></div>
     </td>
   </tr>
