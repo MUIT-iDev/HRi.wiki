@@ -79,3 +79,16 @@ API ที่แสดงรายละเอียดประเภทขอ�
     </td>
   </tr>
 </table></div>
+
+> ## รายละเอียดฟิลด์ข้อมูลที่คืนกลับจากระบบ
+<div width="100%"><table width="100%">
+  <tr><td><b>processId</b></td><td>รหัสการทำงาน</td></tr>
+  <tr><td><b>process</b></td><td>ชื่อ interface ฟังก์ชันในการทำงาน</td></tr>
+  <tr><td><b>status</b></td><td>สถานะการทำงาน [true: ทำงานถูกต้อง, false: การทำงานผิดพลาด]</td></tr>
+  <tr><td><b>message</b></td><td>ข้อความหรือรหัสข้อผิดพลาดจากระบบ</td></tr>
+  <tr><td><b>exception</b></td><td>ข้อผิดพลาดที่เกิดขึ้น</td></tr>
+  <tr><td><b>content</b></td><td>ข้อมูลที่ร้องขอจากระบบ</td></tr>
+  <tr><td><b>stepprocess</b></td><td>ลำดับการทำงานของระบบ</td></tr>
+  <tr><td><b>processtime</b></td><td>ระยะเวลาการทำงานของระบบ แยกเป็น จำนวนวัน ชั่วโมง นาที วินาที และมิลลิวินาที</td></tr>
+</table>
+</div>
