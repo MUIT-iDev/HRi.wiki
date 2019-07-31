@@ -38,6 +38,7 @@
 - Tools
   - [Search Person by SAP ID](https://github.com/MUIT-iDev/HRi/wiki/Search-Person-by-SAP-ID)
   - [Search Person by ID](https://github.com/MUIT-iDev/HRi/wiki/Search-Person-by-ID)
+  - [Search Person by Name of Position Code](https://github.com/MUIT-iDev/HRi/wiki/Search-Personal-by-Name-or-Position)
   - [Search Organization](https://github.com/MUIT-iDev/HRi/wiki/Organization-search)
 
 - History
