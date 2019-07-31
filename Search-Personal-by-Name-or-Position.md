@@ -29,7 +29,7 @@
    <strong>firstName:</strong> "your_query_text",
    <strong>lastName:</strong> "your_query_text",
    <strong>firstNameEn:</strong> "your_query_text",
-   <strong>lastName:</strong> "your_query_text",
+   <strong>lastName:</strong> "your_query_text"
 <strong>}</strong>
   </pre></code></td></tr>
 </table></div>
