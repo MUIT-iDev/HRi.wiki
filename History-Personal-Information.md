@@ -48,7 +48,7 @@
 #### API ที่แสดงรายละเอียดประวัติข้อมูลบุคลากร ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร และวันที่ของข้อมูล
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
-  <tr><td><b>Path</b></td><td><b>/titan/information/v1/personal_profile</b></td></tr>
+  <tr><td><b>Path</b></td><td><b>/titan/history/v1/personal_profile</b></td></tr>
   <tr><td><b>Method</b></td><td><b>POST</b></td></tr>
   <tr><td><b>Query setting</b></td><td><b>Body: raw, Type: text</b></td></tr>
   <tr>
@@ -102,7 +102,7 @@
 
 > ## ตัวอย่างการร้องขอข้อมูล
 <div width="100%"><table width="100%">
-  <tr><td><b>Path</b></td><td>/titan/information/v1/personal_profile</td></tr>
+  <tr><td><b>Path</b></td><td>/titan/history/v1/personal_profile</td></tr>
   <tr><td><b>Method</b></td><td>POST</td></tr>
   <tr><td><b>Query setting</b></td><td>Body: raw, Type: text</td></tr>
   <tr>
