@@ -18,7 +18,7 @@
 
 > # History Personal type API<br />
 #### 
-API ที่แสดงรายละเอียดประเภทของบุคลากรทั้งหมด จากประเภทล่าสุดย้อนไป ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากร
+API ที่แสดงรายละเอียดประเภทของบุคลากรทั้งหมด จากประเภทล่าสุดย้อนไป ตามฟิลด์ข้อมูลที่ผู้ใช้ร้องขอ ด้วย HRi ID ของบุคลากรและวันที่ของข้อมูล
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/history/v1/personal_type</b></td></tr>
@@ -27,7 +27,7 @@ API ที่แสดงรายละเอียดประเภทขอ�
   <tr>
     <td><b>Query data</b></td>
     <td><div style="font-size: 16px">
-<pre><code><strong><i>types</i>(personalId: "​</strong>personal_HRi_id​<strong>") {</strong> 
+<pre><code><strong><i>types</i>(personalId: "​</strong>personal_HRi_id​<strong>", infoDate: "</strong>YYYY-MM-DD<strong>") {</strong> 
         startDate
         endDate
         group
@@ -46,7 +46,7 @@ API ที่แสดงรายละเอียดประเภทขอ�
   <tr>
     <td><b>Query data</b></td>
     <td><div style="font-size: 16px">
-<pre>types(personalId: "​2exxxxxyieo0bxxxxx") { 
+<pre>types(personalId: "​2exxxxxyieo0bxxxxx", infoDate: "2019-11-20") { 
         startDate
         endDate
         group
@@ -71,12 +71,6 @@ API ที่แสดงรายละเอียดประเภทขอ�
                 "endDate": "9999-01-01",
                 "group": "พนักงานวิทยาลัย",
                 "subGroup": "พว.ประจำ-สนับสนุน"
-            },
-            {
-                "startDate": "1998-10-01",
-                "endDate": "2001-09-30",
-                "group": "พนักงานส่วนงาน",
-                "subGroup": "พร.ชั่วคราว-วิชาชีพ"
             }
         ]
     },
