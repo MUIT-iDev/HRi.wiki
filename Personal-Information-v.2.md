@@ -4,12 +4,6 @@
  - ชื่อ-นามสกุล ภาษาไทย
  - ชื่อ-นามสกุล ภาษาอังกฤษ
  - คํานําหน้าชื่อ
- - เพศ
- - วันเกิด
- - ประเทศที่เกิด
- - เชื้อชาติ
- - ศาสนา
- - สถานะการสมรส
  - ตําแหน่งและส่วนงานที่สังกัด
 
 โครงสร้างสําหรับการดึงข้อมูล personal จะประกอบไปด้วย ส่วนของการส่งพารามิเตอร์ personalId ที่เป็นค่า HRi ID ของบุคลากร และฟิลด์ข้อมูลต่างๆ ที่ต้องการ โดยใช้ เทคโนโลยี GraphQL ซึ่งผู้ใช้สามารถเลือกได้ว่าต้องการข้อมูลฟิลด์ใดบ้าง โดยมีรายละเอียดดังนี้
@@ -22,22 +16,13 @@
 | titleV | คํานําหน้าชื่อ วิชาชีพ |
 | titleT | คํานําหน้าชื่อ ราชทินนาม |
 | title | คํานําหน้าชื่อ สามัญ |
-| gender | เพศ |
 | firstName | ชื่อ ภาษาไทย |
 | middleName | ชื่อกลาง ภาษาไทย |
 | lastName | นามสกุล ภาษาไทย |
 | firstNameEn | ชื่อ ภาษาอังกฤษ |
 | middleNameEn | ชื่อกลาง ภาษาอังกฤษ |
 | lastNameEn | นามสกุล ภาษาอังกฤษ |
-| birthDate | วันเกิด ในรูปแบบ ปีค.ศ-เดือน-วัน **ตัวอย่าง** 2018-01-31 |
-| birthCountry | ประเทศที่เกิด |
-| birthPlace | สถานที่เกิด |
-| nationality | เชื้อชาติ |
-| nationalitySecond | เชื้อชาติที่สอง |
-| nationalityThird | เชื้อชาติที่สาม |
-| religious | ศาสนา |
-| marital | สถานะสมรส |
-| positions | ข้อมูลตําแหน่งและส่วนงานที่สังกัด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **key**: HRi ID รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **fullname**: ชื่อตําแหน่งแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **type**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **category**: ประเภทบุคลากร [สายวิชาการ, สายสนับสนุน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **organization**: ส่วนงานที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- key**: HRi ID รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- keycode**: HRi ID รหัสส่วนงานประกอบจากส่วนงานแม่<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- name**: ชื่อส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- fullname**: ชื่อส่วนงานแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- startDate**: วันที่รับตําแหน่ง<br /> |
+| positions | ข้อมูลตําแหน่งและส่วนงานที่สังกัด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **key**: HRi ID รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **fullname**: ชื่อตําแหน่งแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **type**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **category**: ประเภทบุคลากร [สายวิชาการ, สายสนับสนุน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **organization**: ส่วนงานที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- key**: HRi ID รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- keycode**: HRi ID รหัสส่วนงานประกอบจากส่วนงานแม่<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- name**: ชื่อส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- fullname**: ชื่อส่วนงานแบบเต็ม<br /> |
 
 <hr />
 
@@ -58,26 +43,16 @@
     titleV
     titleT
     title
-    gender
     firstName
     middleName
     lastName
     firstNameEn
     middleNameEn
     lastNameEn
-    birthDate
-    birthCountry
-    birthPlace
-    nationality
-    nationalitySecond 
-    nationalityThird 
-    religious 
-    marital 
     positions { 
         key 
         name 
         fullname
-        ​startDate
         type
         category
         organization { 
@@ -107,26 +82,16 @@
     titleV
     titleT
     title
-    gender
     firstName
     middleName
     lastName
     firstNameEn
     middleNameEn
     lastNameEn
-    birthDate
-    birthCountry
-    birthPlace
-    nationality
-    nationalitySecond 
-    nationalityThird 
-    religious 
-    marital 
     positions { 
         key 
         name 
         fullname
-        ​startDate
         type
         category
         organization { 
@@ -157,27 +122,17 @@
             "titleV": "ดร.",
             "titleT": "",
             "title": "นาย",
-            "gender": "ชาย",
             "firstName": "รอมชอม",
             "middleName": null,
             "lastName": "งานดี",
             "firstNameEn": "ROMCHOM",
             "middleNameEn": null,
             "lastNameEn": "NGANDEE",
-            "birthDate": "1978-06-19",
-            "birthCountry": "Thailand",
-            "birthPlace": "กรุงเทพมหานคร", 
-            "nationality": "",
-            "nationalitySecond": "",
-            "nationalityThird": null,
-            "religious": "พุทธ",
-            "marital": "โสด",
             "positions": [
                 {
                     "key": "0o0",
                     "name": "ผู้ช่วยศาสตราจารย์",
                     "fullname": "Instructor",
-                    "startDate": "2018-04-09",
                     "type": "Holder",
                     "category": "สายวิชาการ",
                     "organization": {
@@ -190,7 +145,6 @@
                     "key": "u7y",
                     "name": "รองอธิการบดีฝ่ายการสื่อสาร",
                     "fullname": "Vice President of Communication",
-                    "startDate": "2018-09-15",
                     "type": "รักษาการแทน",
                     "category": "สายสนับสนุน",
                     "organization": {
