@@ -52,14 +52,16 @@
     positions { 
         key 
         name 
-        fullname
+        fullnameTH
+        fullnameEN
         type
         category
         organization { 
             key
             keycode 
             name 
-            fullname  
+            fullnameTH  
+            fullnameEN
         } 
     } 
 <strong>}</strong></code></pre></div>
@@ -91,14 +93,16 @@
     positions { 
         key 
         name 
-        fullname
+        fullnameTH
+        fullnameEN
         type
         category
         organization { 
             key 
             keycode
             name 
-            fullname  
+            fullnameTH  
+            fullnameEN
         } 
     } 
 }</code></pre></div>
@@ -132,26 +136,30 @@
                 {
                     "key": "0o0",
                     "name": "ผู้ช่วยศาสตราจารย์",
-                    "fullname": "Instructor",
+                    "fullnameTH": "Instructor",
+                    "fullnameEN": "Instructor",
                     "type": "Holder",
                     "category": "สายวิชาการ",
                     "organization": {
                         "key": "lkj",
                         "keycode": "001-abc-lkj",
                         "name": "ภาควิชาสังคมศาสตร์",
-                        "fullname": "Department of Social Sicences",
+                        "fullnameTH": "Department of Social Sicences",
+                        "fullnameEN": "Department of Social Sicences"
                     }
                 }, {
                     "key": "u7y",
                     "name": "รองอธิการบดีฝ่ายการสื่อสาร",
-                    "fullname": "Vice President of Communication",
+                    "fullnameTH": "Vice President of Communication",
+                    "fullnameEN": "Vice President of Communication",
                     "type": "รักษาการแทน",
                     "category": "สายสนับสนุน",
                     "organization": {
                         "key": "001",
                         "keycode": "001",
                         "name": "มหาวิทยาลัยมหิดล",
-                        "fullname": "Mahidol University",
+                        "fullnameTH": "Mahidol University",
+                        "fullnameEN": "Mahidol University"
                     }
                 }
             ]
