@@ -1,10 +1,4 @@
-# HRi APIs
- HRI APIs แบ่งเป็นออกเป็น 2 ส่วนตามลักษณะการทำงาน
-1. **HRi Titan API** บริการสำหรับเรียกใช้ข้อมูลจากระบบ HRi  
-2. **HRi Odin API** บริการสำหรับส่งผ่านข้อมูลต้นทางเข้ามาปรับปรุงในระบบ HRi
-
-
-## 1 HRi Titan API 
+## HRi Titan API 
  Titan API ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Titan API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
       
 - Information
@@ -47,9 +41,4 @@
   - [History Personal Information](https://github.com/MUIT-iDev/HRi/wiki/History-Personal-Information)
   - [History Personal Type](https://github.com/MUIT-iDev/HRi/wiki/History-Personal-Type)
 
-
-## 2 HRi Odin API 
- Odin API ทำหน้าที่ให้บริการแก่ระบบข้อมูลต้นทางในการส่งผ่านข้อมูลที่มีการปรับปรุงเพิ่มเติมเข้ามาในระบบ HRi
-
-- [นำเข้าข้อมูลรูปภาพ `Image Information`](https://github.com/MUIT-iDev/HRi/wiki/Save-Image-Information)
      
