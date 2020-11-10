@@ -4,12 +4,6 @@
  - ชื่อ-นามสกุล ภาษาไทย
  - ชื่อ-นามสกุล ภาษาอังกฤษ
  - คํานําหน้าชื่อ
- - เพศ
- - วันเกิด
- - ประเทศที่เกิด
- - สัญชาติ
- - ศาสนา
- - สถานะการสมรส
  - ตําแหน่งและส่วนงานที่สังกัด
 
 โครงสร้างสําหรับการดึงข้อมูล personal จะประกอบไปด้วย ส่วนของการส่งพารามิเตอร์ organizationId ที่เป็นค่า HRi ID ของส่วนงาน และฟิลด์ข้อมูลต่างๆ ที่ต้องการ โดยใช้ เทคโนโลยี GraphQL ซึ่งผู้ใช้สามารถเลือกได้ว่าต้องการข้อมูลฟิลด์ใดบ้าง โดยมีรายละเอียดดังนี้
@@ -22,21 +16,12 @@
 | titleV | คํานําหน้าชื่อ วิชาชีพ |
 | titleT | คํานําหน้าชื่อ ราชทินนาม |
 | title | คํานําหน้าชื่อ สามัญ |
-| gender | เพศ |
 | firstName | ชื่อ ภาษาไทย |
 | middleName | ชื่อกลาง ภาษาไทย |
 | lastName | นามสกุล ภาษาไทย |
 | firstNameEn | ชื่อ ภาษาอังกฤษ |
 | middleNameEn | ชื่อกลาง ภาษาอังกฤษ |
 | lastNameEn | นามสกุล ภาษาอังกฤษ |
-| birthDate | วันเกิด ในรูปแบบ ปีค.ศ-เดือน-วัน **ตัวอย่าง** 2018-01-31 |
-| birthCountry | ประเทศที่เกิด |
-| birthPlace | สถานที่เกิด |
-| nationality | สัญชาติ |
-| nationalitySecond | สัญชาติที่สอง |
-| nationalityThird | สัญชาติที่สาม |
-| religious | ศาสนา |
-| marital | สถานะสมรส |
 | positions | ข้อมูลตําแหน่งและส่วนงานที่สังกัด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **id**: HRi ID รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **fullname**: ชื่อตําแหน่งแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **type**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **organization**: ส่วนงานที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- id**: HRi ID รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- name**: ชื่อส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- fullname**: ชื่อส่วนงานแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- startDate**: วันที่รับตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- faculty**: คณะ/สํานัก ที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**+ id**: HRi ID รหัสคณะ/สํานัก<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**+ name**: ชื่อคณะ/สํานัก<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**+ fullname**: ชื่อคณะ/สํานักแบบเต็ม |
 
 <hr />
@@ -58,7 +43,6 @@
     titleV
     titleT
     title
-    gender
     firstName
     middleName
     lastName
@@ -91,7 +75,6 @@
     titleV
     titleT
     title
-    gender
     firstName
     lastName
     firstNameEn
@@ -124,7 +107,6 @@
                 "titleV": "",
                 "titleT": "",
                 "title": "นางสาว",
-                "gender": "หญิง",
                 "firstName": "ดวงใจ",
                 "middleName": null,
                 "lastName": "ภุมริน",
@@ -147,7 +129,6 @@
                 "titleV": "",
                 "titleT": "",
                 "title": "นาง",
-                "gender": "หญิง",
                 "firstName": "บุษบา",
                 "middleName": null,
                 "lastName": "รำไพ",
