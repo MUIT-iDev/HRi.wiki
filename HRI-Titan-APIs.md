@@ -2,7 +2,7 @@
  Titan API ทำหน้าที่ให้บริการแก่ระบบภายนอกในการเรียกใช้ข้อมูลจาก HRi โดย Titan API จำแนกออกตามลักษณะข้อมูลและการนำไปใช้งาน ได้ดังนี้ 
       
 - Information
-  - [ข้อมูลบุคลากร `Personal Information`](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
+  - [~~ข้อมูลบุคลากร `Personal Information`~~](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information)
   - [ข้อมูลบุคลากร `Personal Information v.2`](https://github.com/MUIT-iDev/HRi/wiki/Personal-Information-v.2)
   - [ประเภทบุคลากร `Personal Type`](https://github.com/MUIT-iDev/HRi/wiki/Personal-Type)
   - [ข้อมูลบุคลากร ภายใต้ส่วนงาน `Organization Personal Information`](https://github.com/MUIT-iDev/HRi/wiki/Organization-Personal-Information)
