@@ -55,7 +55,7 @@
     "​<strong>exception​</strong>​": null,
     "<strong>​content​</strong>​": {
         "id": "c25913dc-xxxx-xxxx-xxxx-e49afc833a04",
-        "content": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE....."
+        "content": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE....."
     },
     "<strong>​​stepprocess</strong>​​": "",
     "<strong>​​processtime​</strong>​": {
