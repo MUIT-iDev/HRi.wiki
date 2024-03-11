@@ -20,7 +20,7 @@
   - [รูปภาพของบุคลากร `Image Content by Image ID`](https://github.com/MUIT-iDev/HRi/wiki/Image-Content-by-Image-ID)
   - [รูปภาพของบุคลากร `Image Preview by Image ID`](https://github.com/MUIT-iDev/HRi/wiki/Image-Preview-by-Image-ID)
 - Master Data
-  - [Title]()
+  - [Title](https://github.com/MUIT-iDev/HRi/wiki/Title)
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
   - [Organization Tree](https://github.com/MUIT-iDev/HRi/wiki/Organization-tree)
   - [Organization Family](https://github.com/MUIT-iDev/HRi/wiki/Organization-family)
