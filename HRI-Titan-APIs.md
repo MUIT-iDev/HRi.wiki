@@ -22,7 +22,7 @@
 - Master Data
   - [Title](https://github.com/MUIT-iDev/HRi/wiki/Title)
   - [Organization MU](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
-  - [Organization MU v.2](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU)
+  - [Organization MU v.2](https://github.com/MUIT-iDev/HRi/wiki/Organization-MU-v.2)
   - [Organization Tree](https://github.com/MUIT-iDev/HRi/wiki/Organization-tree)
   - [Organization Family](https://github.com/MUIT-iDev/HRi/wiki/Organization-family)
   - [Organization Faculty](https://github.com/MUIT-iDev/HRi/wiki/Organization-Faculty-Master-Data)
