@@ -67,7 +67,7 @@
                                 "id": "xyz",
                                 "nameTh": "งานทรัพยากรบุคคล",
                                 "nameEn": "Human Resources",
-                                "child": null
+                                "child": []
                             },
                             {
                                 "id": "1ab",
