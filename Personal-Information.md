@@ -146,6 +146,7 @@
                     "name": "ผู้ช่วยศาสตราจารย์",
                     "fullname": "Instructor",
                     "type": "Holder",
+                    "level": null,
                     "organization": {
                         "id": "lkj",
                         "name": "ภาควิชาสังคมศาสตร์",
@@ -161,6 +162,7 @@
                     "name": "รองอธิการบดีฝ่ายการสื่อสาร",
                     "fullname": "Vice President of Communication",
                     "type": "รักษาการแทน",
+                    "level": null,
                     "organization": {
                         "id": "001",
                         "name": "มหาวิทยาลัยมหิดล",
