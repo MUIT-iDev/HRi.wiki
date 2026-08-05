@@ -23,7 +23,7 @@
 | firstNameEn | ชื่อ ภาษาอังกฤษ |
 | middleNameEn | ชื่อกลาง ภาษาอังกฤษ |
 | lastNameEn | นามสกุล ภาษาอังกฤษ |
-| positions | ข้อมูลตําแหน่งและส่วนงานที่สังกัด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **key**: HRi ID รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **fullname**: ชื่อตําแหน่งแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **type**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **category**: ประเภทบุคลากร [สายวิชาการ, สายสนับสนุน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **organization**: ส่วนงานที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- key**: HRi ID รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- keycode**: HRi ID รหัสส่วนงานประกอบจากส่วนงานแม่<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- name**: ชื่อส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- fullname**: ชื่อส่วนงานแบบเต็ม<br /> |
+| positions | ข้อมูลตําแหน่งและส่วนงานที่สังกัด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **key**: HRi ID รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **fullname**: ชื่อตําแหน่งแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **type**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **category**: ประเภทบุคลากร [สายวิชาการ, สายสนับสนุน]<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;● **level**: ตําแหน่งพิเศษ [เชี่ยวชาญ...,ชำนาญการ...]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **organization**: ส่วนงานที่สังกัด โดยมีฟิลด์ย่อยดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- key**: HRi ID รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- keycode**: HRi ID รหัสส่วนงานประกอบจากส่วนงานแม่<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- name**: ชื่อส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**- fullname**: ชื่อส่วนงานแบบเต็ม<br /> |
 
 <hr />
 
@@ -58,6 +58,7 @@
         fullnameEN
         type
         category
+        level
         organization { 
             key
             keycode 
@@ -100,6 +101,7 @@
         fullnameEN
         type
         category
+        level
         organization { 
             key 
             keycode
@@ -144,6 +146,7 @@
                     "fullnameEN": "Instructor",
                     "type": "Holder",
                     "category": "สายวิชาการ",
+                    "level": null,
                     "organization": {
                         "key": "lkj",
                         "keycode": "001-abc-lkj",
@@ -158,6 +161,7 @@
                     "fullnameEN": "Vice President of Communication",
                     "type": "รักษาการแทน",
                     "category": "สายสนับสนุน",
+                    "level": null,
                     "organization": {
                         "key": "001",
                         "keycode": "001",
