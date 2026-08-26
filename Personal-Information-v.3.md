@@ -8,7 +8,7 @@
  - ประเภทบุคลากร
  - ตําแหน่งและส่วนงานที่สังกัดทั้งหมด
 
-โครงสร้างสําหรับการดึงข้อมูล personal (v3) จะเปลี่ยนมาใช้รูปแบบ RESTful API (GET method) โดยระบุพารามิเตอร์ `{hriid}` ของบุคลากรต่อท้าย URL โดยตรง ระบบจะดึงข้อมูลอย่างรวดเร็วจาก **Redis** เป็นหลัก พร้อมทั้งผ่านกระบวนการกรองข้อมูล ID ภายใน (GUID) และฟิลด์เกี่ยวกับวันที่ออก เพื่อให้ได้ข้อมูลที่กระชับที่สุด โดยมีรายละเอียดดังนี้
+โครงสร้างสําหรับการดึงข้อมูล personal จะประกอบไปด้วย การส่งพารามิเตอร์ผ่านทาง URL Path ด้วยค่า HRi ID ของบุคลากร โดยระบบจะทำการคืนค่าข้อมูลพื้นฐานที่สำคัญของบุคลากรท่านนั้นกลับมาทั้งหมด โดยมีรายละเอียดดังนี้
 
 | Name | Description |
 | --- | --- |
@@ -18,20 +18,20 @@
 | Surname | นามสกุล แยกเป็นภาษาไทย (Th) และภาษาอังกฤษ (En) |
 | Email | อีเมล |
 | Type | ประเภทของบุคลากร แบ่งเป็น<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Academic**: ประเภทสายวิชาการ/บุคลากร<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Employee**: ประเภทพนักงาน (เช่น สายสนับสนุน) |
-| PositionsAll | ข้อมูลตําแหน่งและส่วนงานที่สังกัดทั้งหมด โดยมีฟิลด์ย่อยที่สำคัญดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Key**: รหัสอ้างอิงตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **FullName**: ชื่อตําแหน่งแบบเต็ม (Th/En)<br />&nbsp;&nbsp;&nbsp;&nbsp;● **PositionType**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Level**: ตําแหน่งพิเศษ<br />&nbsp;&nbsp;&nbsp;&nbsp;● **OrganizationKey**: รหัสอ้างอิงส่วนงานต้นสังกัด<br />&nbsp;&nbsp;&nbsp;&nbsp;● **OrganizationFullName**: ข้อมูลส่วนงานต้นสังกัดแบบละเอียด<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Job**: ข้อมูลงานที่รับผิดชอบ |
+| PositionsAll | ข้อมูลตําแหน่งและส่วนงานที่สังกัดทั้งหมด (มีได้หลายตําแหน่งต่อบุคลากรหนึ่งท่าน) โดยมีฟิลด์ย่อยที่สำคัญดังนี้<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Key**: รหัสตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Name**: ชื่อตําแหน่ง<br />&nbsp;&nbsp;&nbsp;&nbsp;● **FullName**: ชื่อตําแหน่งแบบเต็ม (Th/En)<br />&nbsp;&nbsp;&nbsp;&nbsp;● **PositionType**: ประเภทตําแหน่ง [Holder, ได้รับตําแหน่งบริหาร, รักษาการแทน]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Level**: ตําแหน่งพิเศษ [เชี่ยวชาญ...,ชำนาญการ...]<br />&nbsp;&nbsp;&nbsp;&nbsp;● **OrganizationKey**: รหัสส่วนงาน<br />&nbsp;&nbsp;&nbsp;&nbsp;● **OrganizationFullName**: ข้อมูลส่วนงานแบบเต็ม<br />&nbsp;&nbsp;&nbsp;&nbsp;● **Job**: ข้อมูลงานที่รับผิดชอบ |
 
 <hr />
 
 > # Personal Information API v3<br />
-#### API ที่แสดงรายละเอียดข้อมูลบุคลากรฉบับกระชับ ดึงข้อมูลจาก Redis และกรองข้อมูล Internal ID ออก
+#### API ที่แสดงรายละเอียดข้อมูลบุคลากร ด้วย HRi ID ของบุคลากร
 > ## วิธีการร้องขอ
 <div width="100%"><table width="100%">
   <tr><td><b>Path</b></td><td><b>/titan/information/v3/personal_profile/{hriid}</b></td></tr>
   <tr><td><b>Method</b></td><td><b>GET</b></td></tr>
-  <tr><td><b>Query setting</b></td><td><b>ไม่มี (ไม่ต้องระบุ Body)</b></td></tr>
+  <tr><td><b>Query setting</b></td><td><b>ไม่ต้องระบุ Body</b></td></tr>
   <tr>
     <td valign="top"><b>Query data</b></td>
-    <td><div style="font-size: 16px">ระบุ <b>{hriid}</b> ต่อท้าย Path ได้เลย เช่น<br/><code>/titan/information/v3/personal_profile/mockup99hriidxxxxx</code></div>
+    <td><div style="font-size: 16px">ระบุ <b>HRi ID</b> ต่อท้าย Path ได้เลย ตัวอย่างเช่น<br/><code>/titan/information/v3/personal_profile/mockup99hriidxxxxx</code></div>
     </td>
   </tr>
 </table></div>
