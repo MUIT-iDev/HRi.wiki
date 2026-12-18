@@ -9,7 +9,7 @@
      * IP Address ของเครื่องขอใช้บริการ
  2. รับ API Key เพื่อนำไปเรียกใช้ HRi API ([ดูวิธีเรียกใช้ HRi API](#วิธีการเรียกใช้-hri-api))
 
- [ช่องทางการติดต่อลงทะเบียนขอรับ API Key [MUIT-IDEV](https://muit-idev.mahidol.ac.th/?page_id=686)]
+ [ช่องทางการติดต่อลงทะเบียนขอรับ API Key [MUIT-IDEV](https://muit.mahidol.ac.th/hr-development/)]
 
 ### API Endpoints
    HRi API ต้อง Request ด้วย URL ที่มีรูปแบบดังนี้:<br/>
